@@ -1,3 +1,11 @@
+> [!IMPORTANT]
+> **This is a patched copy of `node-fetch@3.3.2`, not the official package.**
+> The code is the npm release with one change: the fix for **CVE-2026-146588** (credentials forwarded on a redirect to the same host on another port), taken unchanged from [node-fetch/node-fetch#1924](https://github.com/node-fetch/node-fetch/pull/1924). `package.json` only changes the version and removes the dev-only and build scripts. Patched file: `src/utils/is.js`.
+> Review the change with `git log -p` on this branch: the first commit is the unmodified npm release.
+> How to use it through npm `overrides`: see the [main README](https://github.com/sk1dcod3r/node-fetch-patched#readme). Original documentation follows.
+
+---
+
 <div align="center">
 	<img src="docs/media/Banner.svg" alt="Node Fetch"/>
 	<br>
